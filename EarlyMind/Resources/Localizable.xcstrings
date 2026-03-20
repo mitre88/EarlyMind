@@ -1,6 +1,392 @@
 {
   "sourceLanguage" : "es",
   "strings" : {
+    "¡Buenas noticias!" : {
+
+    },
+    "¿Cómo fue?" : {
+
+    },
+    "¿Qué observar si no lo logra?" : {
+
+    },
+    "¿Qué observaste?" : {
+
+    },
+    "¿Quién es el pequeño/a que vas a monitorear?" : {
+
+    },
+    "¿Salir del screening?" : {
+
+    },
+    "/ 20 respuestas de riesgo" : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ es elegible (%lld meses)" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ es elegible (%2$lld meses)"
+          }
+        }
+      }
+    },
+    "%@ tiene %lld meses — edad perfecta para el M-CHAT-R/F" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ tiene %2$lld meses — edad perfecta para el M-CHAT-R/F"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
+    },
+    "%lld de %lld hitos de su edad registrados" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld de %2$lld hitos de su edad registrados"
+          }
+        }
+      }
+    },
+    "%lld-%lldm" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld-%2$lldm"
+          }
+        }
+      }
+    },
+    "%lld." : {
+
+    },
+    "%lld%%" : {
+
+    },
+    "⚠️ Este screening NO reemplaza un diagnóstico profesional. Consulta siempre con un pediatra o especialista." : {
+
+    },
+    "1.0.0" : {
+
+    },
+    "7:00 AM — Recordatorio matutino" : {
+
+    },
+    "7:00 PM — Recordatorio vespertino" : {
+
+    },
+    "Acerca de EarlyMind" : {
+
+    },
+    "Activa en ajustes" : {
+
+    },
+    "Activo" : {
+
+    },
+    "Activo — Dynamic Island visible" : {
+
+    },
+    "Agregar hijo/a" : {
+
+    },
+    "Ajustes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paramètres"
+          }
+        }
+      }
+    },
+    "Alto Riesgo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "High Risk"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Risque Élevé"
+          }
+        }
+      }
+    },
+    "Bajo Riesgo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Low Risk"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Risque Faible"
+          }
+        }
+      }
+    },
+    "Base científica" : {
+
+    },
+    "Base Científica" : {
+
+    },
+    "Buscar observaciones" : {
+
+    },
+    "Cancelar" : {
+
+    },
+    "Categoría" : {
+
+    },
+    "Cerrar" : {
+
+    },
+    "Claude" : {
+
+    },
+    "Claude Code" : {
+
+    },
+    "Claude Code Activo" : {
+
+    },
+    "Claude Code en Reposo" : {
+
+    },
+    "Comenzar" : {
+
+    },
+    "Cómo funciona" : {
+
+    },
+    "Configuración rápida" : {
+
+    },
+    "Configurar el Helper de Mac" : {
+
+    },
+    "Contenido del reporte" : {
+
+    },
+    "Contexto, hora, circunstancias..." : {
+
+    },
+    "Continuar" : {
+
+    },
+    "Copia y ejecuta este script en tu Mac para que EarlyMind detecte Claude Code automáticamente:" : {
+
+    },
+    "Copiar script" : {
+
+    },
+    "Crear perfil" : {
+
+    },
+    "Desarrollo" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Development"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Développement"
+          }
+        }
+      }
+    },
+    "Describe lo que observaste" : {
+
+    },
+    "Detener" : {
+
+    },
+    "Diario" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diary"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Journal"
+          }
+        }
+      }
+    },
+    "Diario Reciente" : {
+
+    },
+    "Disponible" : {
+
+    },
+    "Dynamic Island" : {
+
+    },
+    "EarlyMind" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EarlyMind"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EarlyMind"
+          }
+        }
+      }
+    },
+    "Edad para M-CHAT-R/F" : {
+
+    },
+    "Edad: %@" : {
+
+    },
+    "El diario está vacío" : {
+
+    },
+    "El M-CHAT-R/F es para niños de 16 a 30 meses" : {
+
+    },
+    "El PDF se genera localmente. No se sube a ningún servidor." : {
+
+    },
+    "El script envía peticiones POST a localhost:7891 (solo red local, sin internet). EarlyMind escucha en ese puerto y actualiza la Live Activity en tiempo real." : {
+
+    },
+    "Elegible M-CHAT-R/F" : {
+
+    },
+    "Eliminar" : {
+
+    },
+    "Eliminar perfil" : {
+
+    },
+    "En reposo" : {
+
+    },
+    "Esta app es para screening y no reemplaza un diagnóstico profesional." : {
+
+    },
+    "Este screening es para niños de 16-30 meses. %@ tiene %lld meses." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Este screening es para niños de 16-30 meses. %1$@ tiene %2$lld meses."
+          }
+        }
+      }
+    },
+    "Exportar" : {
+
+    },
+    "Exportar reporte" : {
+
+    },
+    "Exportar reporte PDF" : {
+
+    },
+    "Fecha de generación: %@" : {
+
+    },
+    "Fecha de nacimiento" : {
+
+    },
+    "Filtrar por categoría" : {
+
+    },
+    "Filtrar por tipo" : {
+
+    },
+    "Foto (opcional)" : {
+
+    },
+    "Genera un reporte completo para compartir con el médico de %@" : {
+
+    },
+    "Generando..." : {
+
+    },
+    "Generar PDF" : {
+
+    },
+    "Guardar" : {
+
+    },
+    "Guardar resultado" : {
+
+    },
+    "Guía de configuración" : {
+
+    },
+    "Hay cosas que revisar" : {
+
+    },
+    "Historial" : {
+
+    },
+    "Hola," : {
+
+    },
+    "Idioma" : {
+
+    },
+    "Idle" : {
+
+    },
+    "Iniciar Live Activity" : {
+
+    },
+    "Iniciar Screening" : {
+
+    },
     "Inicio" : {
       "localizations" : {
         "en" : {
@@ -13,6 +399,121 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Accueil"
+          }
+        }
+      }
+    },
+    "Ítem de seguimiento prioritario" : {
+
+    },
+    "Listo" : {
+
+    },
+    "M-CHAT-R/F" : {
+
+    },
+    "M-CHAT-R/F (16-30 meses)" : {
+
+    },
+    "M-CHAT-R/F: Robins et al. (2014) JAMA Pediatrics\nCDC Learn the Signs. Act Early (2022)\nBaron-Cohen (2000) Joint Attention theory" : {
+
+    },
+    "Modified Checklist for Autism in Toddlers" : {
+
+    },
+    "Muestra el estado de Claude Code en el Dynamic Island (o notificación en dispositivos sin él)." : {
+
+    },
+    "Nacimiento" : {
+
+    },
+    "No hay entradas en el diario todavía" : {
+
+    },
+    "Nombre" : {
+
+    },
+    "Nombre del niño/a" : {
+
+    },
+    "Nota técnica" : {
+
+    },
+    "Notas adicionales (opcional)" : {
+
+    },
+    "Notificaciones" : {
+
+    },
+    "Nueva entrada" : {
+
+    },
+    "Nuevo perfil" : {
+
+    },
+    "Omitir" : {
+
+    },
+    "Para que EarlyMind detecte cuando Claude Code está activo en tu Mac, necesitas ejecutar un script helper." : {
+
+    },
+    "Perfiles" : {
+
+    },
+    "Pregunta %lld" : {
+
+    },
+    "Pregunta %lld de %lld" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Pregunta %1$lld de %2$lld"
+          }
+        }
+      }
+    },
+    "Primera entrada" : {
+
+    },
+    "Próximos Pasos" : {
+
+    },
+    "Recordatorios diarios" : {
+
+    },
+    "Registra los comportamientos que observas cada día. Pequeñas notas hacen grandes diferencias." : {
+
+    },
+    "Riesgo Moderado" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medium Risk"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Risque Modéré"
+          }
+        }
+      }
+    },
+    "Salir" : {
+
+    },
+    "Score: %lld/20" : {
+
+    },
+    "Score: %lld/20 · %lld respuestas de riesgo" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Score: %1$lld/20 · %2$lld respuestas de riesgo"
           }
         }
       }
@@ -33,117 +534,65 @@
         }
       }
     },
-    "Diario" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Diary"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Journal"
-          }
-        }
-      }
+    "Se eliminarán todos los datos de %@. Esta acción no se puede deshacer." : {
+
     },
-    "Desarrollo" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Development"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Développement"
-          }
-        }
-      }
+    "Señal clave" : {
+
     },
-    "EarlyMind" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "EarlyMind"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "EarlyMind"
-          }
-        }
-      }
+    "Señales de alerta por edad" : {
+
     },
-    "Ajustes" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Settings"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Paramètres"
-          }
-        }
-      }
+    "Siguiente" : {
+
     },
-    "Bajo Riesgo" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Low Risk"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Risque Faible"
-          }
-        }
-      }
+    "Sin hitos específicos para esta edad en la base de datos. Ver todos los rangos." : {
+
     },
-    "Riesgo Moderado" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Medium Risk"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Risque Modéré"
-          }
-        }
-      }
+    "Sin hitos para estos filtros" : {
+
     },
-    "Alto Riesgo" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "High Risk"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Risque Élevé"
-          }
-        }
-      }
+    "Sin perfil activo" : {
+
+    },
+    "Sin screenings aún" : {
+
+    },
+    "Sin screenings realizados" : {
+
+    },
+    "Solo señales de alerta" : {
+
+    },
+    "Sugerencias rápidas" : {
+
+    },
+    "Todas" : {
+
+    },
+    "Todos" : {
+
+    },
+    "Todos los datos se guardan solo en este dispositivo. Nunca se comparten." : {
+
+    },
+    "Tu progreso se perderá. ¿Estás seguro?" : {
+
+    },
+    "Última verificación: %@" : {
+
+    },
+    "Último Screening M-CHAT-R/F" : {
+
+    },
+    "Ver respuestas de riesgo (%lld)" : {
+
+    },
+    "Ver todo" : {
+
+    },
+    "Versión" : {
+
     }
   },
   "version" : "1.0"
