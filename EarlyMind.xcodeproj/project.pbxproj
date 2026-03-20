@@ -41,7 +41,9 @@
 		E88579D5519BC300AB58F974 /* DiaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FBF76E71CFC2909CDE20912 /* DiaryView.swift */; };
 		F38B1AEFC5BB52BA5B814396 /* MochiMascot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2711A0097DBC792386B49646 /* MochiMascot.swift */; };
 		FFDA110BEEB0A584A66602D1 /* OnboardingFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44694CA95E3754BD88AE59D7 /* OnboardingFlowView.swift */; };
-/* End PBXBuildFile section */
+		A51180F8EA3545318B6E559B /* MedicalDisclaimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1563D58EC65B4CEA9867172C /* MedicalDisclaimerView.swift */; };
+				D76C7E85E0C04E58ACDED767 /* AgeBasedScreeningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A0E0CBD0A4143479E8796DC /* AgeBasedScreeningView.swift */; };
+		/* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
 		9BF5DD3907263BC3AC28C5AC /* PBXContainerItemProxy */ = {
@@ -104,7 +106,9 @@
 		BC8BC9AA696F42B60F9A5C47 /* EarlyMind.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EarlyMind.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D955E3D52D52B2821404C0D5 /* ClaudeCodeMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClaudeCodeMonitor.swift; sourceTree = "<group>"; };
 		F89C110DD5D79B82CF4666E0 /* DevelopmentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DevelopmentView.swift; sourceTree = "<group>"; };
-/* End PBXFileReference section */
+		1563D58EC65B4CEA9867172C /* MedicalDisclaimerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MedicalDisclaimerView.swift; sourceTree = "<group>"; };
+				5A0E0CBD0A4143479E8796DC /* AgeBasedScreeningView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AgeBasedScreeningView.swift; sourceTree = "<group>"; };
+		/* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		85613080D517EFFAD3903EB0 /* Frameworks */ = {
@@ -291,6 +295,8 @@
 			children = (
 				E07D73B84CE93C34D2127882 /* Components */,
 				0C2591909395D4EA8C908704 /* ScreeningView.swift */,
+				5A0E0CBD0A4143479E8796DC /* AgeBasedScreeningView.swift */,
+				1563D58EC65B4CEA9867172C /* MedicalDisclaimerView.swift */,
 			);
 			path = Screening;
 			sourceTree = "<group>";
@@ -472,6 +478,8 @@
 				E5C62496692F4F348AAF1B62 /* MainTabView.swift in Sources */,
 				7A8A6AD87CF75B9925F9DE74 /* HomeView.swift in Sources */,
 				201FA7E7999748DD9B28A969 /* ScreeningView.swift in Sources */,
+				D76C7E85E0C04E58ACDED767 /* AgeBasedScreeningView.swift in Sources */,
+				A51180F8EA3545318B6E559B /* MedicalDisclaimerView.swift in Sources */,
 				E689AF5FFC427C917A416457 /* MCHATFlowView.swift in Sources */,
 				E88579D5519BC300AB58F974 /* DiaryView.swift in Sources */,
 				E4A565058442EAF8E7BCDA25 /* DevelopmentView.swift in Sources */,

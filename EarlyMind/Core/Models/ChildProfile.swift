@@ -43,9 +43,17 @@ struct ChildProfile: Identifiable, Codable, Hashable {
         case 0..<6:   return .zeroToSix
         case 6..<12:  return .sixToTwelve
         case 12..<18: return .twelveToEighteen
-        case 18..<24: return .eighteenToTwentyFour
-        default:      return .twentyFourToThirtySix
+        case 18..<31: return .eighteenToThirty
+        case 31..<49: return .thirtyToFortyEight
+        case 49..<61: return .fortyEightToSixty
+        default:      return .sixtyToSeventyTwo
         }
+    }
+
+    /// Si el niño es elegible para la evaluacion adaptativa por edad (12 a 72 meses = 1 a 6 anios)
+    var isEligibleForAgeScreening: Bool {
+        let months = ageInMonths
+        return months >= 12 && months <= 72
     }
 
     /// Si el niño está en el rango de edad para M-CHAT-R/F (16-30 meses)
@@ -79,8 +87,10 @@ enum AgeGroup: String, CaseIterable, Codable {
     case zeroToSix          = "0-6 meses"
     case sixToTwelve        = "6-12 meses"
     case twelveToEighteen   = "12-18 meses"
-    case eighteenToTwentyFour = "18-24 meses"
-    case twentyFourToThirtySix = "24-36 meses"
+    case eighteenToThirty   = "18-30 meses"
+    case thirtyToFortyEight = "30 meses-4 anios"
+    case fortyEightToSixty  = "4-5 anios"
+    case sixtyToSeventyTwo  = "5-6 anios"
 
     var displayName: String { rawValue }
 
@@ -89,8 +99,10 @@ enum AgeGroup: String, CaseIterable, Codable {
         case .zeroToSix:            return "figure.and.child.holdinghands"
         case .sixToTwelve:          return "figure.child"
         case .twelveToEighteen:     return "figure.child.circle"
-        case .eighteenToTwentyFour: return "figure.walk"
-        case .twentyFourToThirtySix: return "figure.run"
+        case .eighteenToThirty:     return "figure.walk"
+        case .thirtyToFortyEight:   return "figure.run"
+        case .fortyEightToSixty:    return "figure.run.circle"
+        case .sixtyToSeventyTwo:    return "figure.stand"
         }
     }
 
@@ -99,8 +111,23 @@ enum AgeGroup: String, CaseIterable, Codable {
         case .zeroToSix:            return 0...5
         case .sixToTwelve:          return 6...11
         case .twelveToEighteen:     return 12...17
-        case .eighteenToTwentyFour: return 18...23
-        case .twentyFourToThirtySix: return 24...36
+        case .eighteenToThirty:     return 18...30
+        case .thirtyToFortyEight:   return 31...48
+        case .fortyEightToSixty:    return 49...60
+        case .sixtyToSeventyTwo:    return 61...72
+        }
+    }
+
+    /// Nombre descriptivo del screening disponible para este grupo
+    var screeningName: String {
+        switch self {
+        case .zeroToSix:            return "Seguimiento con pediatra"
+        case .sixToTwelve:          return "Seniales de alerta 6-12 meses"
+        case .twelveToEighteen:     return "Evaluacion 12-18 meses"
+        case .eighteenToThirty:     return "M-CHAT-R/F + Evaluacion 18-30 meses"
+        case .thirtyToFortyEight:   return "Evaluacion conductual 2-4 anios"
+        case .fortyEightToSixty:    return "Perfil sensorial y social 4-5 anios"
+        case .sixtyToSeventyTwo:    return "Perfil sensorial y social 5-6 anios"
         }
     }
 }

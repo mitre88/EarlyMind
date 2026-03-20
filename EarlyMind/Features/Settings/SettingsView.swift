@@ -10,6 +10,7 @@ struct SettingsView: View {
 
     @State private var showDeleteConfirm = false
     @State private var profileToDelete: ChildProfile?
+    @State private var showMedicalDisclaimer = false
 
     var body: some View {
         NavigationStack {
@@ -117,30 +118,46 @@ struct SettingsView: View {
                     }
                 }
 
+                // MARK: - Información legal y médica
+                Section("Informacion Médica") {
+                    Button {
+                        showMedicalDisclaimer = true
+                    } label: {
+                        Label("Aviso médico importante", systemImage: "heart.text.square.fill")
+                            .foregroundStyle(Color.emPrimary)
+                    }
+
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("Instrumentos validados")
+                            .font(.system(.subheadline, design: .rounded, weight: .semibold))
+                        VStack(alignment: .leading, spacing: 3) {
+                            Text("- M-CHAT-R/F: Robins et al. (2014) JAMA Pediatrics")
+                            Text("- CDC Learn the Signs. Act Early (2022)")
+                            Text("- CARS-2: Schopler et al. (2010)")
+                            Text("- DSM-5-TR: APA (2022)")
+                            Text("- Baron-Cohen (2000) Joint Attention theory")
+                        }
+                        .font(.system(.caption, design: .rounded))
+                        .foregroundStyle(.secondary)
+                        .lineSpacing(2)
+                    }
+                }
+
                 // MARK: - Acerca de
                 Section("Acerca de EarlyMind") {
                     HStack {
                         Text("Versión")
                         Spacer()
-                        Text("1.0.0")
+                        Text("1.1.0")
                             .foregroundStyle(.secondary)
                     }
                     .font(.system(.subheadline, design: .rounded))
-
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text("Base científica")
-                            .font(.system(.subheadline, design: .rounded, weight: .semibold))
-                        Text("M-CHAT-R/F: Robins et al. (2014) JAMA Pediatrics\nCDC Learn the Signs. Act Early (2022)\nBaron-Cohen (2000) Joint Attention theory")
-                            .font(.system(.caption, design: .rounded))
-                            .foregroundStyle(.secondary)
-                            .lineSpacing(2)
-                    }
 
                     HStack {
                         Image(systemName: "exclamationmark.triangle.fill")
                             .font(.caption)
                             .foregroundStyle(Color.emWarning)
-                        Text("Esta app es para screening y no reemplaza un diagnóstico profesional.")
+                        Text("Esta app es para orientacion y no reemplaza un diagnóstico profesional.")
                             .font(.system(.caption, design: .rounded))
                             .foregroundStyle(.secondary)
                     }
@@ -158,6 +175,9 @@ struct SettingsView: View {
             }
             .navigationTitle("Ajustes")
             .navigationBarTitleDisplayMode(.large)
+            .sheet(isPresented: $showMedicalDisclaimer) {
+                MedicalDisclaimerView(isFromSettings: true)
+            }
             .alert("Eliminar perfil", isPresented: $showDeleteConfirm) {
                 Button("Cancelar", role: .cancel) { profileToDelete = nil }
                 Button("Eliminar", role: .destructive) {

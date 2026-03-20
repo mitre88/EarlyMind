@@ -12,6 +12,7 @@ struct HomeView: View {
 
     @State private var mochiMood: MochiMood = .idle
     @State private var showChildPicker = false
+    @State private var showAgeBasedScreening = false
     @State private var appearAnimations = false
 
     var child: ChildProfile? { appState.activeChildProfile }
@@ -97,6 +98,9 @@ struct HomeView: View {
         }
         .sheet(isPresented: $showChildPicker) {
             CreateChildProfileView()
+        }
+        .sheet(isPresented: $showAgeBasedScreening) {
+            AgeBasedScreeningView()
         }
     }
 
@@ -201,33 +205,66 @@ struct HomeView: View {
     // MARK: - Sin screening aún
 
     private var noScreeningCard: some View {
-        VStack(spacing: 12) {
+        VStack(spacing: 14) {
             Image(systemName: "checklist")
                 .font(.largeTitle)
                 .foregroundStyle(Color.emPrimary.opacity(0.7))
 
-            Text("Sin screenings aún")
+            Text("Aún no hay evaluaciones")
                 .font(.system(.headline, design: .rounded, weight: .semibold))
 
-            if let child, child.isEligibleForMCHAT {
-                Text("\(child.name) tiene \(child.ageInMonths) meses — edad perfecta para el M-CHAT-R/F")
-                    .font(.system(.subheadline, design: .rounded))
-                    .foregroundStyle(.secondary)
-                    .multilineTextAlignment(.center)
+            if let child {
+                if child.isEligibleForMCHAT {
+                    Text("\(child.name) tiene \(child.ageInMonths) meses — edad ideal para el M-CHAT-R/F y la evaluacion por edad")
+                        .font(.system(.subheadline, design: .rounded))
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
 
-                NavigationLink(destination: ScreeningView()) {
-                    Text("Iniciar Screening")
-                        .font(.system(.subheadline, design: .rounded, weight: .semibold))
-                        .foregroundStyle(.white)
-                        .padding(.horizontal, 20)
-                        .padding(.vertical, 10)
-                        .background(Capsule().fill(Color.emPrimary))
+                    HStack(spacing: 12) {
+                        NavigationLink(destination: ScreeningView()) {
+                            Text("M-CHAT-R/F")
+                                .font(.system(.caption, design: .rounded, weight: .semibold))
+                                .foregroundStyle(Color.emPrimary)
+                                .padding(.horizontal, 14)
+                                .padding(.vertical, 8)
+                                .background(Capsule().strokeBorder(Color.emPrimary, lineWidth: 1.5))
+                        }
+
+                        Button {
+                            showAgeBasedScreening = true
+                            UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+                        } label: {
+                            Text("Por edad")
+                                .font(.system(.caption, design: .rounded, weight: .semibold))
+                                .foregroundStyle(.white)
+                                .padding(.horizontal, 14)
+                                .padding(.vertical, 8)
+                                .background(Capsule().fill(Color.emSecondary))
+                        }
+                    }
+                } else if child.isEligibleForAgeScreening {
+                    Text("\(child.name) tiene \(child.ageDisplayText) — disponible la evaluacion por edad (CDC + CARS-2)")
+                        .font(.system(.subheadline, design: .rounded))
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
+
+                    Button {
+                        showAgeBasedScreening = true
+                        UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+                    } label: {
+                        Text("Iniciar evaluacion por edad")
+                            .font(.system(.subheadline, design: .rounded, weight: .semibold))
+                            .foregroundStyle(.white)
+                            .padding(.horizontal, 20)
+                            .padding(.vertical, 10)
+                            .background(Capsule().fill(Color.emSecondary))
+                    }
+                } else {
+                    Text("Las evaluaciones estan disponibles a partir de los 12 meses")
+                        .font(.system(.subheadline, design: .rounded))
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
                 }
-            } else {
-                Text("El M-CHAT-R/F es para niños de 16 a 30 meses")
-                    .font(.system(.subheadline, design: .rounded))
-                    .foregroundStyle(.secondary)
-                    .multilineTextAlignment(.center)
             }
         }
         .padding(.vertical, 8)
@@ -269,31 +306,75 @@ struct HomeView: View {
     // MARK: - Quick actions
 
     private var quickActionsSection: some View {
-        LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
-            QuickActionCard(
-                title: "Agregar al diario",
-                icon: "plus.circle.fill",
-                color: .emSecondary,
-                destination: AnyView(DiaryView())
-            )
-            QuickActionCard(
-                title: "Ver hitos",
-                icon: "chart.line.uptrend.xyaxis",
-                color: .emPrimary,
-                destination: AnyView(DevelopmentView())
-            )
-            QuickActionCard(
-                title: "Iniciar screening",
-                icon: "checklist.checked",
-                color: .emLavender,
-                destination: AnyView(ScreeningView())
-            )
-            QuickActionCard(
-                title: "Exportar PDF",
-                icon: "doc.fill",
-                color: .emAccent,
-                destination: AnyView(ExportView())
-            )
+        VStack(spacing: 12) {
+            // Acción primaria: evaluacion por edad (siempre visible)
+            if let child, child.isEligibleForAgeScreening {
+                Button {
+                    showAgeBasedScreening = true
+                    UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+                } label: {
+                    HStack(spacing: 14) {
+                        Image(systemName: "chart.bar.doc.horizontal.fill")
+                            .font(.title2)
+                            .foregroundStyle(.white)
+
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Iniciar evaluacion por edad")
+                                .font(.system(.subheadline, design: .rounded, weight: .semibold))
+                                .foregroundStyle(.white)
+                            Text("Señales de alerta para \(child.ageDisplayText) — basado en CDC + CARS-2")
+                                .font(.system(.caption, design: .rounded))
+                                .foregroundStyle(.white.opacity(0.85))
+                        }
+
+                        Spacer()
+
+                        Image(systemName: "arrow.right")
+                            .font(.caption)
+                            .foregroundStyle(.white.opacity(0.7))
+                    }
+                    .padding(16)
+                    .background(
+                        RoundedRectangle(cornerRadius: 16, style: .continuous)
+                            .fill(
+                                LinearGradient(
+                                    colors: [Color.emSecondary, Color.emPrimary],
+                                    startPoint: .leading,
+                                    endPoint: .trailing
+                                )
+                            )
+                            .shadow(color: Color.emSecondary.opacity(0.35), radius: 8, y: 3)
+                    )
+                }
+                .buttonStyle(.plain)
+            }
+
+            LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
+                QuickActionCard(
+                    title: "Agregar al diario",
+                    icon: "plus.circle.fill",
+                    color: .emSecondary,
+                    destination: AnyView(DiaryView())
+                )
+                QuickActionCard(
+                    title: "Ver hitos",
+                    icon: "chart.line.uptrend.xyaxis",
+                    color: .emPrimary,
+                    destination: AnyView(DevelopmentView())
+                )
+                QuickActionCard(
+                    title: "M-CHAT-R/F",
+                    icon: "checklist.checked",
+                    color: .emLavender,
+                    destination: AnyView(ScreeningView())
+                )
+                QuickActionCard(
+                    title: "Exportar PDF",
+                    icon: "doc.fill",
+                    color: .emAccent,
+                    destination: AnyView(ExportView())
+                )
+            }
         }
     }
 

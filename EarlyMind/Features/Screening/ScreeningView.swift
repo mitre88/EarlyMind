@@ -10,6 +10,8 @@ struct ScreeningView: View {
     @Environment(ScreeningStore.self) private var store
 
     @State private var showMCHATFlow = false
+    @State private var showAgeBasedFlow = false
+    @State private var showDisclaimer = false
     @State private var selectedResult: MCHATResult?
     @State private var appearAnimations = false
 
@@ -20,9 +22,19 @@ struct ScreeningView: View {
             ScrollView {
                 VStack(spacing: 20) {
 
+                    // Aviso médico compacto
+                    medicalAlertBanner
+                        .offset(y: appearAnimations ? 0 : 15)
+                        .opacity(appearAnimations ? 1 : 0)
+
                     // Banner M-CHAT-R/F
                     mchatBanner
                         .offset(y: appearAnimations ? 0 : 20)
+                        .opacity(appearAnimations ? 1 : 0)
+
+                    // Banner evaluacion por edad
+                    ageBasedBanner
+                        .offset(y: appearAnimations ? 0 : 25)
                         .opacity(appearAnimations ? 1 : 0)
 
                     // Historial de screenings
@@ -38,14 +50,17 @@ struct ScreeningView: View {
                 .padding(.horizontal, 16)
                 .padding(.bottom, 20)
             }
-            .navigationTitle("Screening")
+            .navigationTitle("Evaluaciones")
             .navigationBarTitleDisplayMode(.large)
             .toolbarTitleMenu {
                 Button("M-CHAT-R/F (16-30 meses)", systemImage: "checklist.checked") {
                     showMCHATFlow = true
                 }
-                Button("Señales de alerta por edad", systemImage: "exclamationmark.triangle") {
-                    // Navegar a señales de alerta
+                Button("Evaluación por edad (1-6 años)", systemImage: "chart.bar.doc.horizontal") {
+                    showAgeBasedFlow = true
+                }
+                Button("Aviso médico", systemImage: "heart.text.square") {
+                    showDisclaimer = true
                 }
             }
         }
@@ -57,9 +72,55 @@ struct ScreeningView: View {
         .sheet(isPresented: $showMCHATFlow) {
             MCHATFlowView()
         }
+        .sheet(isPresented: $showAgeBasedFlow) {
+            AgeBasedScreeningView()
+        }
+        .sheet(isPresented: $showDisclaimer) {
+            MedicalDisclaimerView(isFromSettings: true)
+        }
         .sheet(item: $selectedResult) { result in
             MCHATResultView(result: result)
         }
+    }
+
+    // MARK: - Banner de aviso médico compacto
+
+    private var medicalAlertBanner: some View {
+        Button {
+            showDisclaimer = true
+            UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: "heart.text.square.fill")
+                    .font(.title3)
+                    .foregroundStyle(Color.emPrimary)
+
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Herramienta de orientación")
+                        .font(.system(.subheadline, design: .rounded, weight: .semibold))
+                        .foregroundStyle(.primary)
+                    Text("No reemplaza el diagnóstico profesional. Toca para leer el aviso médico completo.")
+                        .font(.system(.caption, design: .rounded))
+                        .foregroundStyle(.secondary)
+                }
+
+                Spacer()
+
+                Image(systemName: "chevron.right")
+                    .font(.caption)
+                    .foregroundStyle(.tertiary)
+            }
+            .padding(14)
+            .background(
+                RoundedRectangle(cornerRadius: 14, style: .continuous)
+                    .fill(Color.emPrimary.opacity(0.06))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 14, style: .continuous)
+                            .strokeBorder(Color.emPrimary.opacity(0.2), lineWidth: 1)
+                    )
+            )
+        }
+        .buttonStyle(.plain)
     }
 
     // MARK: - Banner M-CHAT-R/F
@@ -131,6 +192,78 @@ struct ScreeningView: View {
         }
         .buttonStyle(.plain)
         .disabled(!(child?.isEligibleForMCHAT ?? false))
+    }
+
+    // MARK: - Banner evaluacion por edad
+
+    private var ageBasedBanner: some View {
+        Button {
+            if let child, child.ageInMonths >= 12 && child.ageInMonths <= 72 {
+                showAgeBasedFlow = true
+                UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+            }
+        } label: {
+            VStack(alignment: .leading, spacing: 14) {
+                HStack {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("Evaluacion por Edad")
+                            .font(.system(.title3, design: .rounded, weight: .bold))
+                            .foregroundStyle(.white)
+                        Text("Señales de alerta CDC + CARS-2 adaptado")
+                            .font(.system(.caption, design: .rounded))
+                            .foregroundStyle(.white.opacity(0.85))
+                    }
+                    Spacer()
+                    Image(systemName: "chart.bar.doc.horizontal.fill")
+                        .font(.largeTitle)
+                        .foregroundStyle(.white.opacity(0.9))
+                        .symbolEffect(.bounce.up, value: showAgeBasedFlow)
+                }
+
+                Divider()
+                    .background(.white.opacity(0.3))
+
+                HStack(spacing: 16) {
+                    InfoPill(text: "8-12 preguntas", icon: "list.number")
+                    InfoPill(text: "1 a 6 años", icon: "calendar")
+                    InfoPill(text: "~4 min", icon: "clock")
+                }
+
+                if let child {
+                    let eligible = child.ageInMonths >= 12 && child.ageInMonths <= 72
+                    if eligible {
+                        HStack(spacing: 6) {
+                            Image(systemName: "checkmark.circle.fill")
+                                .foregroundStyle(.white)
+                            Text("\(child.name) (\(child.ageDisplayText)) — evaluacion disponible")
+                                .font(.system(.caption, design: .rounded, weight: .semibold))
+                                .foregroundStyle(.white)
+                        }
+                        .padding(.vertical, 6)
+                        .padding(.horizontal, 12)
+                        .background(.white.opacity(0.2), in: Capsule())
+                    } else {
+                        Text("Disponible para niños de 12 meses a 6 años.")
+                            .font(.system(.caption, design: .rounded))
+                            .foregroundStyle(.white.opacity(0.8))
+                    }
+                }
+            }
+            .padding(18)
+            .background(
+                RoundedRectangle(cornerRadius: 20, style: .continuous)
+                    .fill(
+                        LinearGradient(
+                            colors: [Color.emSecondary, Color(red: 0.22, green: 0.55, blue: 0.75)],
+                            startPoint: .topLeading,
+                            endPoint: .bottomTrailing
+                        )
+                    )
+                    .shadow(color: Color.emSecondary.opacity(0.35), radius: 12, y: 5)
+            )
+        }
+        .buttonStyle(.plain)
+        .disabled(!(child.map { $0.ageInMonths >= 12 && $0.ageInMonths <= 72 } ?? false))
     }
 
     // MARK: - Historial de screenings

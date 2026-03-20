@@ -314,9 +314,15 @@ struct MCHATResultView: View {
                 VStack(spacing: 12) {
                     MochiMascot(mood: mochiMood, size: 100)
 
-                    Text(result.riskLevel == .low ? "¡Buenas noticias!" : "Hay cosas que revisar")
-                        .font(.system(.title3, design: .rounded, weight: .bold))
-                        .multilineTextAlignment(.center)
+                    VStack(spacing: 4) {
+                        Text(result.riskLevel == .low ? "Resultado tranquilizador" : "Resultado con indicadores")
+                            .font(.system(.title3, design: .rounded, weight: .bold))
+                            .multilineTextAlignment(.center)
+
+                        Text("Completado el \(result.completedAt.formatted(date: .abbreviated, time: .omitted))")
+                            .font(.system(.caption, design: .rounded))
+                            .foregroundStyle(.secondary)
+                    }
                 }
                 .padding(.top, 20)
 
@@ -367,6 +373,14 @@ struct MCHATResultView: View {
                 if !result.failedQuestions.isEmpty {
                     failedQuestionsSection
                 }
+
+                // Guion para el pediatra
+                if result.riskLevel != .low {
+                    pediatricScriptCard
+                }
+
+                // Disclaimer
+                mchatDisclaimerFooter
 
                 // Botones de acción
                 actionButtons
@@ -468,6 +482,57 @@ struct MCHATResultView: View {
             }
         }
         .earlyMindCard()
+    }
+
+    // MARK: - Guion para el pediatra
+
+    private var pediatricScriptCard: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Label("Cómo hablar con tu pediatra", systemImage: "stethoscope")
+                .font(.system(.subheadline, design: .rounded, weight: .semibold))
+                .foregroundStyle(Color.emSecondary)
+
+            Text("Puedes decirle esto a tu médico:")
+                .font(.system(.caption, design: .rounded))
+                .foregroundStyle(.secondary)
+
+            let script: String = {
+                switch result.riskLevel {
+                case .medium:
+                    return "\"Apliqué el M-CHAT-R/F y obtuve un score de \(result.riskScore)/20. Algunos indicadores están presentes. Tengo el reporte completo. ¿Podría derivarme a un especialista en desarrollo infantil?\""
+                case .high:
+                    return "\"El M-CHAT-R/F muestra un score de \(result.riskScore)/20 con múltiples indicadores de alerta. Necesito una derivación urgente a un neuropediatra o especialista en ASD.\""
+                default:
+                    return ""
+                }
+            }()
+
+            Text(script)
+                .font(.system(.subheadline, design: .rounded, weight: .medium))
+                .foregroundStyle(.primary)
+                .padding(12)
+                .background(Color.emSecondary.opacity(0.08), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .earlyMindCard()
+    }
+
+    // MARK: - Disclaimer footer
+
+    private var mchatDisclaimerFooter: some View {
+        Text("El M-CHAT-R/F es una herramienta de screening. Un resultado de riesgo no significa un diagnóstico de autismo. Solo un profesional especializado puede diagnosticar el Trastorno del Espectro Autista.")
+            .font(.system(.caption, design: .rounded))
+            .foregroundStyle(.secondary)
+            .multilineTextAlignment(.center)
+            .padding(12)
+            .background(
+                RoundedRectangle(cornerRadius: 12, style: .continuous)
+                    .fill(Color.emWarning.opacity(0.08))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 12, style: .continuous)
+                            .strokeBorder(Color.emWarning.opacity(0.25), lineWidth: 1)
+                    )
+            )
     }
 
     // MARK: - Preguntas de riesgo
