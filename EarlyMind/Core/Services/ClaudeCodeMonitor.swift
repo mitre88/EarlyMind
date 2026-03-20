@@ -24,6 +24,7 @@ import Foundation
 import Network
 import Observation
 import ActivityKit
+import UIKit
 
 @Observable
 @MainActor
@@ -158,20 +159,19 @@ final class ClaudeCodeMonitor {
 
 // MARK: - Live Activity para Claude Code (Dynamic Island)
 
-/// Atributos de la Live Activity del tracker de Claude Code
+/// Atributos de la Live Activity del tracker de Claude Code.
+/// NOTA: Esta definición es compartida con la extensión EarlyMindLiveActivity.
+/// Debe mantenerse sincronizada con EarlyMindLiveActivityWidget.swift.
 struct ClaudeTrackerAttributes: ActivityAttributes {
 
-    /// Estado dinámico que cambia durante la actividad
     struct ContentState: Codable, Hashable {
         var isActive: Bool
         var lastUpdate: Date
-
         var statusText: String {
             isActive ? "Claude está trabajando..." : "Claude en reposo"
         }
     }
 
-    /// Atributo estático (no cambia durante la actividad)
     let sessionStartDate: Date
 }
 

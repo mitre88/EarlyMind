@@ -335,7 +335,7 @@ struct DynamicIslandPreview: View {
 
                     // Texto de estado
                     Text(isActive ? "Activo" : "Idle")
-                        .font(.system(size: 11, design: .rounded, weight: .semibold))
+                        .font(.system(size: 11, weight: .semibold, design: .rounded))
                         .foregroundStyle(.white)
                 }
             }

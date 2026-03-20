@@ -1,6 +1,7 @@
 // MainTabView.swift
-// Navegación principal con Tab Bar iOS 26 (Liquid Glass automático).
-// 5 tabs: Home, Screening, Diario, Desarrollo, Claude.
+// Navegación principal con Tab Bar iOS 17+.
+// iOS 26 aplica Liquid Glass automáticamente al TabView.
+// Usa la API clásica .tag() para compatibilidad con iOS 17+.
 
 import SwiftUI
 
@@ -13,32 +14,41 @@ struct MainTabView: View {
         TabView(selection: $selectedTab) {
 
             // Tab 1: Home — Dashboard
-            Tab("Inicio", systemImage: "house.fill", value: AppTab.home) {
-                HomeView()
-            }
+            HomeView()
+                .tabItem {
+                    Label("Inicio", systemImage: "house.fill")
+                }
+                .tag(AppTab.home)
 
             // Tab 2: Screening — M-CHAT-R/F
-            Tab("Screening", systemImage: "checklist.checked", value: AppTab.screening) {
-                ScreeningView()
-            }
+            ScreeningView()
+                .tabItem {
+                    Label("Screening", systemImage: "checklist.checked")
+                }
+                .tag(AppTab.screening)
 
             // Tab 3: Diario — Log diario
-            Tab("Diario", systemImage: "book.closed.fill", value: AppTab.diary) {
-                DiaryView()
-            }
+            DiaryView()
+                .tabItem {
+                    Label("Diario", systemImage: "book.closed.fill")
+                }
+                .tag(AppTab.diary)
 
             // Tab 4: Desarrollo — Timeline de hitos
-            Tab("Desarrollo", systemImage: "chart.line.uptrend.xyaxis", value: AppTab.development) {
-                DevelopmentView()
-            }
+            DevelopmentView()
+                .tabItem {
+                    Label("Desarrollo", systemImage: "chart.line.uptrend.xyaxis")
+                }
+                .tag(AppTab.development)
 
             // Tab 5: Claude — Monitor Dynamic Island
-            Tab("Claude", systemImage: "waveform.circle.fill", value: AppTab.claude) {
-                ClaudeTrackerView()
-            }
+            ClaudeTrackerView()
+                .tabItem {
+                    Label("Claude", systemImage: "waveform.circle.fill")
+                }
+                .tag(AppTab.claude)
         }
-        .tabViewStyle(.automatic)
-        // iOS 26 aplica Liquid Glass automáticamente al TabView
+        // iOS 26 aplica Liquid Glass automáticamente
     }
 }
 

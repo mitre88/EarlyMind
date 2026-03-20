@@ -7,10 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		01896929CD50D1730D71C2BB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5CD8E88587C318D7FD95342D /* Foundation.framework */; };
 		02E5E72CC81D5E8D48EEDD3F /* ScreeningStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B94788814DC4F5B128698A2E /* ScreeningStore.swift */; };
 		06D44D0D939CA80DD0CA643A /* Network.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 705969AA1237FCCA4747AA26 /* Network.framework */; };
-		0C00B790A9BAF17FECBA65D5 /* Observation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 13CC4923C49D74CE7FD18481 /* Observation.framework */; };
 		0DF2887ECE246C66C7B2C2FD /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A45195AC35BAE12B58B7E2CC /* RootView.swift */; };
 		11A0554833F67277CC8847F0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2EF8C539C19351662A7677CD /* Assets.xcassets */; };
 		14530D12BEFD01CD701AE83F /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FE8EAE63DF92F73255CFA86 /* NotificationService.swift */; };
@@ -70,42 +68,42 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		0345466DE632B54F0F2C8B6D /* ClaudeTrackerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ClaudeTrackerView.swift; path = EarlyMind/Features/ClaudeTracker/ClaudeTrackerView.swift; sourceTree = "<group>"; };
+		0345466DE632B54F0F2C8B6D /* ClaudeTrackerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ClaudeTrackerView.swift; path = ClaudeTrackerView.swift; sourceTree = "<group>"; };
 		0826583A86DE60534235495C /* EarlyMindLiveActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = EarlyMindLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		0C2591909395D4EA8C908704 /* ScreeningView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScreeningView.swift; path = EarlyMind/Features/Screening/ScreeningView.swift; sourceTree = "<group>"; };
-		0DC246746E27395C8F16A534 /* MCHATFlowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MCHATFlowView.swift; path = EarlyMind/Features/Screening/Components/MCHATFlowView.swift; sourceTree = "<group>"; };
-		1015C9D82217CB4E3DC5744C /* HomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = EarlyMind/Features/Home/HomeView.swift; sourceTree = "<group>"; };
+		0C2591909395D4EA8C908704 /* ScreeningView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScreeningView.swift; path = ScreeningView.swift; sourceTree = "<group>"; };
+		0DC246746E27395C8F16A534 /* MCHATFlowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MCHATFlowView.swift; path = MCHATFlowView.swift; sourceTree = "<group>"; };
+		1015C9D82217CB4E3DC5744C /* HomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		131E8C4345687854969A5569 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = "<group>"; };
 		13CC4923C49D74CE7FD18481 /* Observation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Observation.framework; path = System/Library/Frameworks/Observation.framework; sourceTree = "<group>"; };
-		1432EEA03AD30A58FB88CAC8 /* ExportView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExportView.swift; path = EarlyMind/Features/Settings/ExportView.swift; sourceTree = "<group>"; };
+		1432EEA03AD30A58FB88CAC8 /* ExportView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExportView.swift; path = ExportView.swift; sourceTree = "<group>"; };
 		222CE47A45B6E6315ED87FBC /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = "<group>"; };
 		26A7A8A2CC1CEF415A829DF8 /* ActivityKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ActivityKit.framework; path = System/Library/Frameworks/ActivityKit.framework; sourceTree = "<group>"; };
-		2711A0097DBC792386B49646 /* MochiMascot.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MochiMascot.swift; path = EarlyMind/Core/Mascot/MochiMascot.swift; sourceTree = "<group>"; };
-		28D494F981CE5447D1C84232 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; name = Localizable.xcstrings; path = EarlyMind/Resources/Localizable.xcstrings; sourceTree = "<group>"; };
-		2D00FD075A4892837730EF30 /* ColorSystem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ColorSystem.swift; path = EarlyMind/Core/Extensions/ColorSystem.swift; sourceTree = "<group>"; };
-		2EF8C539C19351662A7677CD /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = EarlyMind/Resources/Assets.xcassets; sourceTree = "<group>"; };
-		3B6B43B72BA35B3C31D780B1 /* AppState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppState.swift; path = EarlyMind/Core/Models/AppState.swift; sourceTree = "<group>"; };
-		3FBF76E71CFC2909CDE20912 /* DiaryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DiaryView.swift; path = EarlyMind/Features/Diary/DiaryView.swift; sourceTree = "<group>"; };
+		2711A0097DBC792386B49646 /* MochiMascot.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MochiMascot.swift; path = MochiMascot.swift; sourceTree = "<group>"; };
+		28D494F981CE5447D1C84232 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; name = Localizable.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		2D00FD075A4892837730EF30 /* ColorSystem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ColorSystem.swift; path = ColorSystem.swift; sourceTree = "<group>"; };
+		2EF8C539C19351662A7677CD /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
+		3B6B43B72BA35B3C31D780B1 /* AppState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppState.swift; path = AppState.swift; sourceTree = "<group>"; };
+		3FBF76E71CFC2909CDE20912 /* DiaryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DiaryView.swift; path = DiaryView.swift; sourceTree = "<group>"; };
 		43A30F48C77CC90D1AA7CFED /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = "<group>"; };
-		44694CA95E3754BD88AE59D7 /* OnboardingFlowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OnboardingFlowView.swift; path = EarlyMind/Features/Onboarding/OnboardingFlowView.swift; sourceTree = "<group>"; };
-		48B097E186C4A8C84F84E7EF /* DevelopmentMilestone.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DevelopmentMilestone.swift; path = EarlyMind/Core/Models/DevelopmentMilestone.swift; sourceTree = "<group>"; };
+		44694CA95E3754BD88AE59D7 /* OnboardingFlowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OnboardingFlowView.swift; path = OnboardingFlowView.swift; sourceTree = "<group>"; };
+		48B097E186C4A8C84F84E7EF /* DevelopmentMilestone.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DevelopmentMilestone.swift; path = DevelopmentMilestone.swift; sourceTree = "<group>"; };
 		5CD8E88587C318D7FD95342D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		5D61FE252453FF7A36103441 /* CreateChildProfileView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CreateChildProfileView.swift; path = EarlyMind/Features/ChildProfile/CreateChildProfileView.swift; sourceTree = "<group>"; };
-		6D56EA551C58BF61189D94D2 /* MainTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MainTabView.swift; path = EarlyMind/Features/Home/MainTabView.swift; sourceTree = "<group>"; };
-		6F0C45BEEFDF193F456C8932 /* EarlyMindLiveActivityWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EarlyMindLiveActivityWidget.swift; path = EarlyMindLiveActivity/EarlyMindLiveActivityWidget.swift; sourceTree = "<group>"; };
-		6FE8EAE63DF92F73255CFA86 /* NotificationService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NotificationService.swift; path = EarlyMind/Core/Services/NotificationService.swift; sourceTree = "<group>"; };
+		5D61FE252453FF7A36103441 /* CreateChildProfileView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CreateChildProfileView.swift; path = CreateChildProfileView.swift; sourceTree = "<group>"; };
+		6D56EA551C58BF61189D94D2 /* MainTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MainTabView.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		6F0C45BEEFDF193F456C8932 /* EarlyMindLiveActivityWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EarlyMindLiveActivityWidget.swift; path = EarlyMindLiveActivityWidget.swift; sourceTree = "<group>"; };
+		6FE8EAE63DF92F73255CFA86 /* NotificationService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NotificationService.swift; path = NotificationService.swift; sourceTree = "<group>"; };
 		705969AA1237FCCA4747AA26 /* Network.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Network.framework; path = System/Library/Frameworks/Network.framework; sourceTree = "<group>"; };
-		7840CF3383F13AF6AF891735 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = EarlyMind/Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		7AF656F8A17D44DC1FE8ECE9 /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = EarlyMind/Features/Settings/SettingsView.swift; sourceTree = "<group>"; };
-		A41CE109021D1747AD574D04 /* EarlyMindApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EarlyMindApp.swift; path = EarlyMind/App/EarlyMindApp.swift; sourceTree = "<group>"; };
-		A45195AC35BAE12B58B7E2CC /* RootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = EarlyMind/App/RootView.swift; sourceTree = "<group>"; };
-		B4D9E54A253FF8F936C95EBD /* MCHATScreening.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MCHATScreening.swift; path = EarlyMind/Core/Models/MCHATScreening.swift; sourceTree = "<group>"; };
-		B88B942D305D4A60F590ED74 /* ChildProfile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChildProfile.swift; path = EarlyMind/Core/Models/ChildProfile.swift; sourceTree = "<group>"; };
-		B94788814DC4F5B128698A2E /* ScreeningStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScreeningStore.swift; path = EarlyMind/Core/Services/ScreeningStore.swift; sourceTree = "<group>"; };
+		7840CF3383F13AF6AF891735 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7AF656F8A17D44DC1FE8ECE9 /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A41CE109021D1747AD574D04 /* EarlyMindApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EarlyMindApp.swift; path = EarlyMindApp.swift; sourceTree = "<group>"; };
+		A45195AC35BAE12B58B7E2CC /* RootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B4D9E54A253FF8F936C95EBD /* MCHATScreening.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MCHATScreening.swift; path = MCHATScreening.swift; sourceTree = "<group>"; };
+		B88B942D305D4A60F590ED74 /* ChildProfile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ChildProfile.swift; path = ChildProfile.swift; sourceTree = "<group>"; };
+		B94788814DC4F5B128698A2E /* ScreeningStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScreeningStore.swift; path = ScreeningStore.swift; sourceTree = "<group>"; };
 		BB9C1659774174C89303D31C /* EarlyMind.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EarlyMind.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BC8BC9AA696F42B60F9A5C47 /* EarlyMind.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EarlyMind.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		D955E3D52D52B2821404C0D5 /* ClaudeCodeMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ClaudeCodeMonitor.swift; path = EarlyMind/Core/Services/ClaudeCodeMonitor.swift; sourceTree = "<group>"; };
-		F89C110DD5D79B82CF4666E0 /* DevelopmentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DevelopmentView.swift; path = EarlyMind/Features/Development/DevelopmentView.swift; sourceTree = "<group>"; };
+		D955E3D52D52B2821404C0D5 /* ClaudeCodeMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ClaudeCodeMonitor.swift; path = ClaudeCodeMonitor.swift; sourceTree = "<group>"; };
+		F89C110DD5D79B82CF4666E0 /* DevelopmentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DevelopmentView.swift; path = DevelopmentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -119,7 +117,6 @@
 				3B8C77F01C27014862F7824B /* ActivityKit.framework in Frameworks */,
 				B8DFBAC480A3E581B69478B9 /* UserNotifications.framework in Frameworks */,
 				06D44D0D939CA80DD0CA643A /* Network.framework in Frameworks */,
-				0C00B790A9BAF17FECBA65D5 /* Observation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -546,8 +543,8 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				DEVELOPMENT_TEAM = "";
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_NSExtension = "{\"NSExtensionPointIdentifier\"=>\"com.apple.widgetkit-extension\"}";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = EarlyMindLiveActivity/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.earlymind.app.liveactivity;
 				PRODUCT_NAME = EarlyMindLiveActivity;
@@ -565,8 +562,8 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				DEVELOPMENT_TEAM = "";
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_NSExtension = "{\"NSExtensionPointIdentifier\"=>\"com.apple.widgetkit-extension\"}";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = EarlyMindLiveActivity/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.earlymind.app.liveactivity;
 				PRODUCT_NAME = EarlyMindLiveActivity;
@@ -610,59 +607,6 @@
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
-		};
-		98BAB6948C60ED82B4BC70BC /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_HARDENED_RUNTIME = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = EarlyMind/Resources/Info.plist;
-				INFOPLIST_KEY_NSCameraUsageDescription = "EarlyMind necesita acceder a la cámara para agregar una foto de perfil de tu hijo/a.";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "EarlyMind necesita acceder a tu galería para seleccionar una foto de perfil.";
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.earlymind.app;
-				SDKROOT = iphoneos;
-				SUPPORTS_LIVE_ACTIVITIES = YES;
-				SWIFT_VERSION = 6.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		D1BE732E82E1BBEA32C6FC50 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_HARDENED_RUNTIME = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = EarlyMind/Resources/Info.plist;
-				INFOPLIST_KEY_NSCameraUsageDescription = "EarlyMind necesita acceder a la cámara para agregar una foto de perfil de tu hijo/a.";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "EarlyMind necesita acceder a tu galería para seleccionar una foto de perfil.";
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.earlymind.app;
-				SDKROOT = iphoneos;
-				SUPPORTS_LIVE_ACTIVITIES = YES;
-				SWIFT_VERSION = 6.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
 		};
 		D7B1799388D946BF5DD19034 /* Release */ = {
 			isa = XCBuildConfiguration;

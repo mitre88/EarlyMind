@@ -8,6 +8,7 @@
 // No reemplaza un diagnóstico profesional. Derivar siempre a especialista.
 
 import Foundation
+import SwiftUI
 
 // MARK: - Las 20 preguntas oficiales del M-CHAT-R/F
 

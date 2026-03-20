@@ -2,10 +2,34 @@
 // Widget Extension para Live Activities del tracker de Claude Code.
 // Soporta Dynamic Island (compact, minimal, expanded) y Lock Screen.
 // Target: iOS 17+ con ActivityKit.
+//
+// NOTA: ClaudeTrackerAttributes se define AQUÍ también porque la extensión
+// no puede importar el target principal. Debe mantenerse sincronizada con
+// ClaudeCodeMonitor.swift en el target principal.
 
 import ActivityKit
 import WidgetKit
 import SwiftUI
+
+// MARK: - Atributos de la Live Activity (duplicados del target principal para la extensión)
+
+/// Atributos de la Live Activity del tracker de Claude Code.
+/// IMPORTANTE: mantener sincronizado con la definición en ClaudeCodeMonitor.swift
+struct ClaudeTrackerAttributes: ActivityAttributes {
+
+    /// Estado dinámico que cambia durante la actividad
+    struct ContentState: Codable, Hashable {
+        var isActive: Bool
+        var lastUpdate: Date
+
+        var statusText: String {
+            isActive ? "Claude está trabajando..." : "Claude en reposo"
+        }
+    }
+
+    /// Atributo estático (no cambia durante la actividad)
+    let sessionStartDate: Date
+}
 
 // MARK: - Widget principal
 
@@ -151,7 +175,7 @@ struct LockScreenLiveActivityView: View {
                           Color(red: 0.3, green: 0.9, blue: 0.6) : Color.gray.opacity(0.4))
                     .frame(width: 10, height: 10)
                 Text(context.state.isActive ? "ON" : "OFF")
-                    .font(.system(size: 9, design: .monospaced, weight: .bold))
+                    .font(.system(size: 9, weight: .bold, design: .monospaced))
                     .foregroundStyle(context.state.isActive ?
                                     Color(red: 0.3, green: 0.9, blue: 0.6) : .gray)
             }
