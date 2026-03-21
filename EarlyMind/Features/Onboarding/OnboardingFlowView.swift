@@ -37,16 +37,9 @@ struct OnboardingFlowView: View {
 
     var body: some View {
         ZStack {
-            // Fondo gradiente cálido
-            LinearGradient(
-                colors: [
-                    Color(red: 0.96, green: 0.90, blue: 0.97),
-                    Color(red: 0.88, green: 0.93, blue: 0.99)
-                ],
-                startPoint: .topLeading,
-                endPoint: .bottomTrailing
-            )
-            .ignoresSafeArea()
+            // Fondo gradiente — blanco puro para máximo contraste de texto
+            Color.white
+                .ignoresSafeArea()
 
             VStack(spacing: 0) {
                 // Slides con TabView (paginado)
@@ -196,7 +189,7 @@ struct OnboardingPageView: View {
                 Text(page.description)
                     .font(.system(.body, design: .rounded))
                     .multilineTextAlignment(.center)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Color(red: 0.25, green: 0.25, blue: 0.30))
                     .lineSpacing(4)
                     .padding(.horizontal, 32)
                     .opacity(descVisible ? 1.0 : 0.0)

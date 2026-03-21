@@ -12,9 +12,9 @@ final class AppState {
     // MARK: - Onboarding
 
     /// Si el usuario ya completó el onboarding (persiste en UserDefaults)
-    var hasCompletedOnboarding: Bool {
-        get { UserDefaults.standard.bool(forKey: "em_hasCompletedOnboarding") }
-        set { UserDefaults.standard.set(newValue, forKey: "em_hasCompletedOnboarding") }
+    /// NOTA: debe ser stored property (no computed) para que @Observable trackee cambios
+    var hasCompletedOnboarding: Bool = UserDefaults.standard.bool(forKey: "em_hasCompletedOnboarding") {
+        didSet { UserDefaults.standard.set(hasCompletedOnboarding, forKey: "em_hasCompletedOnboarding") }
     }
 
     // MARK: - Perfiles de hijos
@@ -34,22 +34,18 @@ final class AppState {
     // MARK: - Configuración de idioma
 
     /// Idioma seleccionado por el usuario (override del sistema)
-    var selectedLanguage: AppLanguage {
-        get {
-            let stored = UserDefaults.standard.string(forKey: "em_selectedLanguage") ?? "es"
-            return AppLanguage(rawValue: stored) ?? .spanish
-        }
-        set {
-            UserDefaults.standard.set(newValue.rawValue, forKey: "em_selectedLanguage")
-        }
+    var selectedLanguage: AppLanguage = {
+        let stored = UserDefaults.standard.string(forKey: "em_selectedLanguage") ?? "es"
+        return AppLanguage(rawValue: stored) ?? .spanish
+    }() {
+        didSet { UserDefaults.standard.set(selectedLanguage.rawValue, forKey: "em_selectedLanguage") }
     }
 
     // MARK: - Notificaciones
 
     /// Si las notificaciones diarias están activas
-    var notificationsEnabled: Bool {
-        get { UserDefaults.standard.bool(forKey: "em_notificationsEnabled") }
-        set { UserDefaults.standard.set(newValue, forKey: "em_notificationsEnabled") }
+    var notificationsEnabled: Bool = UserDefaults.standard.bool(forKey: "em_notificationsEnabled") {
+        didSet { UserDefaults.standard.set(notificationsEnabled, forKey: "em_notificationsEnabled") }
     }
 
     // MARK: - Claude Tracker

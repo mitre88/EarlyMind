@@ -1,7 +1,19 @@
 {
   "sourceLanguage" : "es",
   "strings" : {
-    "¡Buenas noticias!" : {
+    "- Baron-Cohen (2000) Joint Attention theory" : {
+
+    },
+    "- CARS-2: Schopler et al. (2010)" : {
+
+    },
+    "- CDC Learn the Signs. Act Early (2022)" : {
+
+    },
+    "- DSM-5-TR: APA (2022)" : {
+
+    },
+    "- M-CHAT-R/F: Robins et al. (2014) JAMA Pediatrics" : {
 
     },
     "¿Cómo fue?" : {
@@ -14,6 +26,9 @@
 
     },
     "¿Quién es el pequeño/a que vas a monitorear?" : {
+
+    },
+    "¿Salir de la evaluación?" : {
 
     },
     "¿Salir del screening?" : {
@@ -32,6 +47,16 @@
         }
       }
     },
+    "%@ (%@) — evaluacion disponible" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ (%2$@) — evaluacion disponible"
+          }
+        }
+      }
+    },
     "%@ es elegible (%lld meses)" : {
       "localizations" : {
         "es" : {
@@ -42,12 +67,22 @@
         }
       }
     },
-    "%@ tiene %lld meses — edad perfecta para el M-CHAT-R/F" : {
+    "%@ tiene %@ — disponible la evaluacion por edad (CDC + CARS-2)" : {
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "%1$@ tiene %2$lld meses — edad perfecta para el M-CHAT-R/F"
+            "value" : "%1$@ tiene %2$@ — disponible la evaluacion por edad (CDC + CARS-2)"
+          }
+        }
+      }
+    },
+    "%@ tiene %lld meses — edad ideal para el M-CHAT-R/F y la evaluacion por edad" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ tiene %2$lld meses — edad ideal para el M-CHAT-R/F y la evaluacion por edad"
           }
         }
       }
@@ -55,12 +90,32 @@
     "%lld" : {
 
     },
+    "%lld de %lld" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld de %2$lld"
+          }
+        }
+      }
+    },
     "%lld de %lld hitos de su edad registrados" : {
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "%1$lld de %2$lld hitos de su edad registrados"
+          }
+        }
+      }
+    },
+    "%lld de %lld indicadores presentes" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld de %2$lld indicadores presentes"
           }
         }
       }
@@ -84,7 +139,7 @@
     "⚠️ Este screening NO reemplaza un diagnóstico profesional. Consulta siempre con un pediatra o especialista." : {
 
     },
-    "1.0.0" : {
+    "1.1.0" : {
 
     },
     "7:00 AM — Recordatorio matutino" : {
@@ -124,6 +179,26 @@
         }
       }
     },
+    "Al continuar, confirmas haber leído este aviso" : {
+
+    },
+    "Algunos Indicadores" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Some Indicators"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quelques Indicateurs"
+          }
+        }
+      }
+    },
     "Alto Riesgo" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -140,6 +215,47 @@
           }
         }
       }
+    },
+    "Antes de comenzar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before you begin"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avant de commencer"
+          }
+        }
+      }
+    },
+    "Aún no hay evaluaciones" : {
+
+    },
+    "Aviso médico" : {
+
+    },
+    "Aviso Médico" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medical Disclaimer"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avis Médical"
+          }
+        }
+      }
+    },
+    "Aviso médico importante" : {
+
     },
     "Bajo Riesgo" : {
       "extractionState" : "stale",
@@ -158,9 +274,6 @@
         }
       }
     },
-    "Base científica" : {
-
-    },
     "Base Científica" : {
 
     },
@@ -174,6 +287,9 @@
 
     },
     "Cerrar" : {
+
+    },
+    "Cerrar evaluación" : {
 
     },
     "Claude" : {
@@ -194,10 +310,32 @@
     "Cómo funciona" : {
 
     },
+    "Cómo hablar con tu pediatra" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How to talk to your pediatrician"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comment parler à votre pédiatre"
+          }
+        }
+      }
+    },
+    "Completado el %@" : {
+
+    },
     "Configuración rápida" : {
 
     },
     "Configurar el Helper de Mac" : {
+
+    },
+    "Consulta inmediata si observas" : {
 
     },
     "Contenido del reporte" : {
@@ -207,6 +345,9 @@
 
     },
     "Continuar" : {
+
+    },
+    "Continuar evaluación" : {
 
     },
     "Copia y ejecuta este script en tu Mac para que EarlyMind detecte Claude Code automáticamente:" : {
@@ -230,6 +371,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Développement"
+          }
+        }
+      }
+    },
+    "Desarrollo Típico" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typical Development"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Développement Typique"
           }
         }
       }
@@ -262,6 +420,9 @@
     "Disponible" : {
 
     },
+    "Disponible para niños de 12 meses a 6 años." : {
+
+    },
     "Dynamic Island" : {
 
     },
@@ -281,6 +442,9 @@
         }
       }
     },
+    "EarlyMind usa instrumentos de detección validados científicamente (M-CHAT-R/F, CDC Milestones) para ayudarte a identificar señales del desarrollo de tu hijo/a. Los resultados son orientativos — no constituyen un diagnóstico médico." : {
+
+    },
     "Edad para M-CHAT-R/F" : {
 
     },
@@ -290,7 +454,7 @@
     "El diario está vacío" : {
 
     },
-    "El M-CHAT-R/F es para niños de 16 a 30 meses" : {
+    "El M-CHAT-R/F es una herramienta de screening. Un resultado de riesgo no significa un diagnóstico de autismo. Solo un profesional especializado puede diagnosticar el Trastorno del Espectro Autista." : {
 
     },
     "El PDF se genera localmente. No se sube a ningún servidor." : {
@@ -311,7 +475,29 @@
     "En reposo" : {
 
     },
-    "Esta app es para screening y no reemplaza un diagnóstico profesional." : {
+    "Entiendo y acepto continuar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I understand and accept to continue"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je comprends et accepte de continuer"
+          }
+        }
+      }
+    },
+    "Esta app es para orientacion y no reemplaza un diagnóstico profesional." : {
+
+    },
+    "Esta app es una herramienta de orientación" : {
+
+    },
+    "Esta evaluación es orientativa y no constituye un diagnóstico médico. Solo un profesional de la salud especializado puede diagnosticar el Trastorno del Espectro Autista." : {
 
     },
     "Este screening es para niños de 16-30 meses. %@ tiene %lld meses." : {
@@ -320,6 +506,44 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Este screening es para niños de 16-30 meses. %1$@ tiene %2$lld meses."
+          }
+        }
+      }
+    },
+    "Evaluación no disponible para esta edad" : {
+
+    },
+    "Evaluacion por Edad" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Age-Based Screening"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Évaluation par Âge"
+          }
+        }
+      }
+    },
+    "Evaluación por edad (1-6 años)" : {
+
+    },
+    "Evaluaciones" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screenings"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Évaluations"
           }
         }
       }
@@ -348,6 +572,9 @@
     "Foto (opcional)" : {
 
     },
+    "Fuente: %@" : {
+
+    },
     "Genera un reporte completo para compartir con el médico de %@" : {
 
     },
@@ -366,8 +593,21 @@
     "Guía de configuración" : {
 
     },
-    "Hay cosas que revisar" : {
-
+    "Herramienta de orientación" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guidance tool"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outil d'orientation"
+          }
+        }
+      }
     },
     "Historial" : {
 
@@ -381,10 +621,42 @@
     "Idle" : {
 
     },
-    "Iniciar Live Activity" : {
+    "Información importante" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Important information"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Information importante"
+          }
+        }
+      }
+    },
+    "Informacion Médica" : {
 
     },
-    "Iniciar Screening" : {
+    "Iniciar evaluacion por edad" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start age-based screening"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Démarrer l'évaluation par âge"
+          }
+        }
+      }
+    },
+    "Iniciar Live Activity" : {
 
     },
     "Inicio" : {
@@ -403,7 +675,35 @@
         }
       }
     },
+    "Instrumentos validados" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Validated instruments"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instruments validés"
+          }
+        }
+      }
+    },
+    "Instrumentos validados utilizados" : {
+
+    },
     "Ítem de seguimiento prioritario" : {
+
+    },
+    "Las evaluaciones estan disponibles a partir de los 12 meses" : {
+
+    },
+    "Las evaluaciones están disponibles para niños de 12 a 72 meses (1 a 6 años)." : {
+
+    },
+    "Lee esto antes de usar EarlyMind" : {
 
     },
     "Listo" : {
@@ -415,20 +715,53 @@
     "M-CHAT-R/F (16-30 meses)" : {
 
     },
-    "M-CHAT-R/F: Robins et al. (2014) JAMA Pediatrics\nCDC Learn the Signs. Act Early (2022)\nBaron-Cohen (2000) Joint Attention theory" : {
-
-    },
     "Modified Checklist for Autism in Toddlers" : {
 
     },
     "Muestra el estado de Claude Code en el Dynamic Island (o notificación en dispositivos sin él)." : {
 
     },
+    "Múltiples Indicadores" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multiple Indicators"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indicateurs Multiples"
+          }
+        }
+      }
+    },
     "Nacimiento" : {
+
+    },
+    "No esperes a que el niño/a 'crezca y lo supere'. La intervención temprana marca la diferencia." : {
 
     },
     "No hay entradas en el diario todavía" : {
 
+    },
+    "No reemplaza el diagnóstico profesional. Toca para leer el aviso médico completo." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Does not replace professional diagnosis. Tap to read the full medical disclaimer."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne remplace pas le diagnostic professionnel. Appuyez pour lire l'avis médical complet."
+          }
+        }
+      }
     },
     "Nombre" : {
 
@@ -460,6 +793,9 @@
     "Perfiles" : {
 
     },
+    "Por edad" : {
+
+    },
     "Pregunta %lld" : {
 
     },
@@ -479,10 +815,41 @@
     "Próximos Pasos" : {
 
     },
+    "Próximos pasos recomendados" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommended next steps"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prochaines étapes recommandées"
+          }
+        }
+      }
+    },
+    "Puedes decirle esto a tu médico:" : {
+
+    },
+    "Qué NO puede hacer EarlyMind" : {
+
+    },
+    "Qué puede hacer EarlyMind" : {
+
+    },
     "Recordatorios diarios" : {
 
     },
     "Registra los comportamientos que observas cada día. Pequeñas notas hacen grandes diferencias." : {
+
+    },
+    "Resultado con indicadores" : {
+
+    },
+    "Resultado tranquilizador" : {
 
     },
     "Riesgo Moderado" : {
@@ -540,140 +907,6 @@
     "Señal clave" : {
 
     },
-    "Señales de alerta por edad" : {
-
-    },
-    "Siguiente" : {
-
-    },
-    "Sin hitos específicos para esta edad en la base de datos. Ver todos los rangos." : {
-
-    },
-    "Sin hitos para estos filtros" : {
-
-    },
-    "Sin perfil activo" : {
-
-    },
-    "Sin screenings aún" : {
-
-    },
-    "Sin screenings realizados" : {
-
-    },
-    "Solo señales de alerta" : {
-
-    },
-    "Sugerencias rápidas" : {
-
-    },
-    "Todas" : {
-
-    },
-    "Todos" : {
-
-    },
-    "Todos los datos se guardan solo en este dispositivo. Nunca se comparten." : {
-
-    },
-    "Tu progreso se perderá. ¿Estás seguro?" : {
-
-    },
-    "Última verificación: %@" : {
-
-    },
-    "Último Screening M-CHAT-R/F" : {
-
-    },
-    "Ver respuestas de riesgo (%lld)" : {
-
-    },
-    "Ver todo" : {
-
-    },
-    "Versión" : {
-
-    },
-    "Aviso Médico" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Medical Disclaimer"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avis Médical"
-          }
-        }
-      }
-    },
-    "Herramienta de orientación" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Guidance tool"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Outil d'orientation"
-          }
-        }
-      }
-    },
-    "No reemplaza el diagnóstico profesional. Toca para leer el aviso médico completo." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Does not replace professional diagnosis. Tap to read the full medical disclaimer."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ne remplace pas le diagnostic professionnel. Appuyez pour lire l'avis médical complet."
-          }
-        }
-      }
-    },
-    "Evaluaciones" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Screenings"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Évaluations"
-          }
-        }
-      }
-    },
-    "Evaluacion por Edad" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Age-Based Screening"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Évaluation par Âge"
-          }
-        }
-      }
-    },
     "Señales de alerta CDC + CARS-2 adaptado" : {
       "localizations" : {
         "en" : {
@@ -690,181 +923,65 @@
         }
       }
     },
-    "Desarrollo Típico" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Typical Development"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Développement Typique"
-          }
-        }
-      }
+    "Señales de alerta para %@ — basado en CDC + CARS-2" : {
+
     },
-    "Algunos Indicadores" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Some Indicators"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Quelques Indicateurs"
-          }
-        }
-      }
+    "Siguiente" : {
+
     },
-    "Múltiples Indicadores" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Multiple Indicators"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicateurs Multiples"
-          }
-        }
-      }
+    "Sin hitos específicos para esta edad en la base de datos. Ver todos los rangos." : {
+
     },
-    "Próximos pasos recomendados" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Recommended next steps"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prochaines étapes recommandées"
-          }
-        }
-      }
+    "Sin hitos para estos filtros" : {
+
     },
-    "Cómo hablar con tu pediatra" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "How to talk to your pediatrician"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Comment parler à votre pédiatre"
-          }
-        }
-      }
+    "Sin perfil activo" : {
+
     },
-    "Entiendo y acepto continuar" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "I understand and accept to continue"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Je comprends et accepte de continuer"
-          }
-        }
-      }
+    "Sin screenings realizados" : {
+
     },
-    "Antes de comenzar" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Before you begin"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avant de commencer"
-          }
-        }
-      }
+    "Solo señales de alerta" : {
+
     },
-    "Información importante" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Important information"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Information importante"
-          }
-        }
-      }
+    "Solo un profesional de la salud especializado (pediatra, neuropediatra, psicólogo infantil) puede realizar un diagnóstico oficial del Trastorno del Espectro Autista." : {
+
     },
-    "Riesgo Moderado" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Moderate Risk"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Risque Modéré"
-          }
-        }
-      }
+    "Sugerencias rápidas" : {
+
     },
-    "Iniciar evaluacion por edad" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Start age-based screening"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Démarrer l'évaluation par âge"
-          }
-        }
-      }
+    "Todas" : {
+
     },
-    "Instrumentos validados" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Validated instruments"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instruments validés"
-          }
-        }
-      }
+    "Todos" : {
+
+    },
+    "Todos los datos se guardan solo en este dispositivo. Nunca se comparten." : {
+
+    },
+    "Tu progreso se perderá." : {
+
+    },
+    "Tu progreso se perderá. ¿Estás seguro?" : {
+
+    },
+    "Última verificación: %@" : {
+
+    },
+    "Último Screening M-CHAT-R/F" : {
+
+    },
+    "Ver indicadores detectados (%lld)" : {
+
+    },
+    "Ver respuestas de riesgo (%lld)" : {
+
+    },
+    "Ver todo" : {
+
+    },
+    "Versión" : {
+
     }
   },
   "version" : "1.0"
